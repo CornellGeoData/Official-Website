@@ -72,7 +72,7 @@ export const PROJECTS: Project[] = [
     tag: 'Tech x CUPI Partnership',
     tagColor: '#c92556',
     title: 'LiDAR Hexapod',
-    body: 'Developing a LiDAR survey robot with Cornell Physical Intelligence. The robot is on the bench, and its walking controller is being tested in simulation.',
+    body: 'Developing a LiDAR survey robot with Cornell Physical Intelligence. It's assembled and powered, and autonomous systems are next.',
     photo: '/projects/hexapod-walk.webp',
     video: { src: '/projects/hexapod-walk.mp4', label: "In simulation, the hexapod is pushed off a ledge, lands upside down, and keeps walking." },
     photoAspect: '3/2',

@@ -21,23 +21,22 @@ export interface Post {
 // slug must match a PROJECTS slug to link project card -> post
 export const POSTS: Post[] = [
   {
-    slug: 'hexapod-on-the-bench',
+    slug: 'hexapod-assembly-december-2026',
     kind: 'blog',
     date: 'December 2026',
     tag: 'Tech x CUPI',
     tagColor: '#c92556',
-    title: 'The hexapod is off the screen and on the bench',
-    dek: "After a fall of walking in simulation, the robot we're building with CUPI has a real body.",
+    title: 'Hexapod update: assembled and powered',
+    dek: "The robot we're building with CUPI is put together and has power.",
     photo: '/blog/hexapod-bench.webp',
-    photoCaption: 'Six legs, 18 motors, and most of a workbench.',
+    photoCaption: 'The assembled hexapod on the workbench.',
     body: [
-      "Last month, our LiDAR hexapod only existed in simulation. Now it has a body, and it takes up most of a workbench.",
-      "Every leg has three motors, one for each joint. All six legs bolt onto a black frame around a flat metal plate, which leaves room in the middle for the computer and battery.",
-      "It hasn't taken a step yet. Next up are the motor controls and a sensor head for the LiDAR scanner and a depth camera. After that, we get to see how much of what it learned in simulation holds up on a real floor.",
+      "Quick update on the LiDAR hexapod we're building with Cornell Physical Intelligence (CUPI): we've finished the mechanical assembly and the power system.",
+      "Autonomous systems are coming next, so the robot can walk a survey route on its own.",
     ],
     links: [
       { label: 'Explore the hexapod in 3D', href: '#/sensors/hexapod' },
-      { label: 'How it learned to walk in simulation', href: '#/posts/hexapod-locomotion-fall-2026' },
+      { label: 'Last update: testing the walking controller', href: '#/posts/hexapod-locomotion-fall-2026' },
     ],
   },
   {
