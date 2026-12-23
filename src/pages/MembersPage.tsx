@@ -5,6 +5,12 @@ import { MEMBERS, SUBTEAM_COLORS, SUBTEAM_BADGES, SUBTEAM_BLURBS, SUBTEAM_COUNT,
 
 const TEAMS = [...new Set(MEMBERS.map((m) => m.subteam))];
 
+const isOnBackdrop = (event: React.MouseEvent<HTMLDialogElement>) => {
+  const box = event.currentTarget.getBoundingClientRect();
+  return event.target === event.currentTarget
+    && (event.clientX < box.left || event.clientX > box.right || event.clientY < box.top || event.clientY > box.bottom);
+};
+
 const teamLabel = (s: string): string => (s === 'Leadership' ? s : `${s} team`);
 
 export function MembersPage() {
@@ -12,6 +18,7 @@ export function MembersPage() {
   const [copyStatus, setCopyStatus] = useState('');
   const contactRef = useRef<HTMLDialogElement>(null);
   const openerRef = useRef<HTMLButtonElement | null>(null);
+  const pressStartedOutside = useRef(false);
 
   useEffect(() => {
     if (!selectedMember) return;
@@ -104,6 +111,8 @@ export function MembersPage() {
         ref={contactRef}
         className="member-contact-dialog"
         aria-labelledby="member-contact-name"
+        onPointerDown={(event) => { pressStartedOutside.current = isOnBackdrop(event); }}
+        onClick={(event) => { if (pressStartedOutside.current && isOnBackdrop(event)) event.currentTarget.close(); }}
         onClose={() => { setSelectedMember(null); openerRef.current?.focus(); }}
       >
         {selectedMember && <>
