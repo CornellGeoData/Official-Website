@@ -43,5 +43,9 @@ The API key needs only these scopes:
 | Suspend, never delete | Claude | Pages keep their author, and it can be undone | Deleting accounts |
 | Encryption keys made on the server's disk at first start | Claude | Nobody has to handle or paste them | Keys typed into Railway |
 
-The keys live on the `outline-volume` disk in `keys/`. Losing that disk loses uploads and signs everyone out, so keep
-its backups on.
+The keys live on the `outline-volume` disk in `keys/`. Losing that disk loses uploads and signs everyone out.
+
+## Still missing
+
+Backups. Railway only offers them on its Pro plan, so the wiki needs its own copy somewhere else before it holds
+anything that matters.
