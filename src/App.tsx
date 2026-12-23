@@ -188,6 +188,10 @@ export default function App() {
             <div style={{ flex: '1 1 220px' }}>
               <span style={{ fontFamily: MANTI, fontWeight: 600, fontSize: 20 }}>CU GeoData</span>
               <img src="/cornell-engineering.svg" alt="Cornell Duffield College of Engineering" style={{ display: 'block', height: 22, width: 'auto', maxWidth: '100%', marginTop: 20 }} />
+              <a href="https://wiki.cornellgeodata.com" target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, marginTop: 8, padding: '12px 12px 12px 0', fontSize: 14 }}>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2" /><path d="M8 11V7a4 4 0 0 1 8 0v4" /></svg>
+                Team wiki
+              </a>
             </div>
             <div style={{ flex: '1 1 220px' }}>
               <div style={{ fontFamily: RESIPLE, fontSize: 12, lineHeight: '22px', letterSpacing: '0.16em', textTransform: 'uppercase', color: '#7c909b' }}>Supported by</div>
