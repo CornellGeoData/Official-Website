@@ -1,6 +1,6 @@
 # GeoData wiki
 
-The members' wiki is [Outline](https://github.com/outline/outline) 1.14.1, running on Railway as its own project beside
+The members' wiki lives at https://wiki.cornellgeodata.com. It is [Outline](https://github.com/outline/outline) 1.14.1, running on Railway as its own project beside
 the public site. This folder holds the roster sync and the reasons behind the setup.
 
 This repository is public. Wiki pages, keys and private email addresses never go in it.
@@ -24,7 +24,13 @@ Claim it the moment it goes online, then turn on "Require invites" and turn off 
 sharing the address. The claim form works before Google login is set up, and a later Google login with the same email
 lands on the same admin account. Outline refuses to start with `GOOGLE_CLIENT_ID` set and no `GOOGLE_CLIENT_SECRET`.
 
-This wiki was claimed and locked on December 23, 2026.
+This wiki was claimed and locked on December 23, 2026. Google login with the admin's Cornell account was tested on the live
+wiki that day and landed on the same admin account.
+
+## Address
+
+`wiki` is a CNAME in Cloudflare that points at Railway, set to DNS only. Outline's `URL` variable and the return address
+in the Google client must both match the address, so change all three together.
 
 ## Google login
 
