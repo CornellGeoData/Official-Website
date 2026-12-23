@@ -539,5 +539,12 @@
     "email": "elw242@cornell.edu",
     "major": "Atmospheric Science",
     "graduationYear": 2029
+  },
+  {
+    "name": "Zeeshan Shariff",
+    "subteam": "Data",
+    "photo": "/members/zeeshan.webp",
+    "email": "zs523@cornell.edu",
+    "major": "Computer Science & Information Science"
   }
 ]
