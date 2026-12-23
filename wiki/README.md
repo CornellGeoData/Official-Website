@@ -1,0 +1,47 @@
+# GeoData wiki
+
+The members' wiki is [Outline](https://github.com/outline/outline) 1.14.1, running on Railway as its own project beside
+the public site. This folder holds the roster sync and the reasons behind the setup.
+
+This repository is public. Wiki pages, keys and private email addresses never go in it.
+
+## Who gets in
+
+1. "Require invites" is on in Outline (Settings, Security). An email with no invite is refused, Cornell or not.
+2. `sync-roster.mjs` invites everyone in `src/data/members.json` and puts them in a group called Roster.
+3. Someone who leaves the roster is suspended. Their open tabs stop working and they cannot log back in.
+4. Anyone else, such as an advisor, is invited by hand in Outline. The sync only removes people in the Roster group, so
+   it leaves them alone.
+
+A merge to `main` that adds a person to `members.json` gives that person the wiki. Review those changes with that in mind.
+
+## Sync
+
+```bash
+WIKI_URL=... WIKI_API_KEY=... node wiki/sync-roster.mjs
+```
+
+It prints what it would do. Add `--apply` to do it. It stops without changing anything when the roster is empty, when
+invites are not required, or when it would remove more than 10 people (`--force` overrides that last one).
+
+It never touches admins and never reinstates a suspended person. Do that by hand in Outline.
+
+The API key needs only these scopes:
+
+```
+/api/auth.info /api/users.list /api/users.invite /api/users.suspend /api/groups.*
+```
+
+## Decisions
+
+| Decision | Whose | Reason | Turned down |
+| --- | --- | --- | --- |
+| Outline | Orion | Editor, search, history and Google login already exist | Cloudflare Access: free tier stops at 50 people. A wiki built into the site: the editor and search would be ours to maintain |
+| Google login, approved emails only | Orion | Members already have Cornell Google accounts | |
+| Separate Railway project | Claude | A wiki fault cannot take down the public site | Running it inside the site's server |
+| Roster is the approved list | Claude | One list to keep, already reviewed | A second list of emails |
+| Suspend, never delete | Claude | Pages keep their author, and it can be undone | Deleting accounts |
+| Encryption keys made on the server's disk at first start | Claude | Nobody has to handle or paste them | Keys typed into Railway |
+
+The keys live on the `outline-volume` disk in `keys/`. Losing that disk loses uploads and signs everyone out, so keep
+its backups on.
