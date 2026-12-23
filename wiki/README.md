@@ -7,7 +7,9 @@ This repository is public. Wiki pages, keys and private email addresses never go
 
 ## Who gets in
 
-1. "Require invites" is on in Outline (Settings, Security). An email with no invite is refused, Cornell or not.
+1. "Require invites" is on in Outline. An email with no invite is refused, Cornell or not. "Allow users to send invites"
+   and public sharing are off (Settings, Security). Outline ships with both on, and then any member can let in a Gmail
+   address.
 2. `sync-roster.mjs` invites everyone in `src/data/members.json` and puts them in a group called Roster.
 3. Someone who leaves the roster is suspended. Their open tabs stop working and they cannot log back in.
 4. Anyone else, such as an advisor, is invited by hand in Outline. The sync only removes people in the Roster group, so
@@ -18,8 +20,11 @@ A merge to `main` that adds a person to `members.json` gives that person the wik
 ## First start
 
 A new Outline shows a "Create workspace" form to anyone who opens the address, and whoever fills it in is the admin.
-Claim it the moment it goes online, then turn on "Require invites" before sharing the address. Until both are done, keep
-the service offline.
+Claim it the moment it goes online, then turn on "Require invites" and turn off member invites and public sharing before
+sharing the address. The claim form works before Google login is set up, and a later Google login with the same email
+lands on the same admin account. Outline refuses to start with `GOOGLE_CLIENT_ID` set and no `GOOGLE_CLIENT_SECRET`.
+
+This wiki was claimed and locked on December 23, 2026.
 
 ## Google login
 
@@ -34,7 +39,7 @@ WIKI_URL=... WIKI_API_KEY=... node wiki/sync-roster.mjs
 ```
 
 It prints what it would do. Add `--apply` to do it. It stops without changing anything when the roster is empty, when
-invites are not required, or when it would remove more than 10 people (`--force` overrides that last one).
+invites are not required, when members can send invites, or when it would remove more than 10 people (`--force` overrides that last one).
 
 It never touches admins and never reinstates a suspended person. Do that by hand in Outline.
 

@@ -48,6 +48,7 @@ if (!roster.size) throw new Error('the roster is empty, nothing was changed');
 
 const { data: { team } } = await api('auth.info');
 if (!team.inviteRequired) throw new Error('"Require invites" is off, so anyone can join. Turn it on in Settings, Security first.');
+if (team.preferences?.membersCanInvite !== false) throw new Error('"Allow users to send invites" is on, so any member can let people in. Turn it off in Settings, Security first.');
 
 const users = await all('users.list', { filter: 'all' }, (d) => d);
 const byEmail = new Map(users.map((u) => [u.email?.toLowerCase(), u]));
