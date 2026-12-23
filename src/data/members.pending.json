@@ -2,7 +2,7 @@
   {
     "name": "Iris Johnson",
     "subteam": "Air",
-    "photo": "",
+    "photo": "/members/iris.webp",
     "email": "iaj23@cornell.edu",
     "major": "Earth and Climate Sciences",
     "linkedin": "https://www.linkedin.com/in/iris-johnson-091670397"
@@ -53,7 +53,7 @@
   {
     "name": "Anna Malikov",
     "subteam": "Water",
-    "photo": "/members/anna.webp",
+    "photo": "",
     "email": "am3597@cornell.edu",
     "major": "Biological Sciences"
   },
