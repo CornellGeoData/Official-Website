@@ -87,7 +87,7 @@ app.get('/api/aqi-lifetime', async (_req, res) => {
 // the Soilmote lifetime archive: Zynect takes ~a minute to assemble it, so one
 // upstream fetch is shared by all visitors and refreshed every 6h. Serials must
 // match SOILMOTES in src/pages/visualizations/sensorData.ts (internal ids, not portal aliases).
-const SOIL_SERIALS = ['eggba7714fb1f826a6a', 'egg6489edb8c8318336'];
+const SOIL_SERIALS = ['egg6489edb8c8318336'];
 let soilLife = { t: 0, p: null };
 app.get('/api/soil-lifetime', async (_req, res) => {
   if (!soilLife.p || Date.now() - soilLife.t > 6 * 3600_000) {

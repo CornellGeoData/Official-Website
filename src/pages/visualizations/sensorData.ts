@@ -211,11 +211,9 @@ export const EGGS = [
 ];
 
 // Zynect Soilmotes ride the same Wicked Device API as the eggs, but the grouped
-// feed is keyed by internal serial (the portal name, e.g. CENSE, is an alias).
+// feed is keyed by internal serial (the portal name, e.g. NINJA, is an alias).
 // That API needs no key and allows any origin, so the client fetches it directly.
 export const SOILMOTES = [
-  // labelBelow: sits under GLITZ/CAMPS, so its name drops beneath the dot
-  { id: 'eggba7714fb1f826a6a', name: 'CENSE', location: 'Gamefarm', lifeFrom: Date.parse('2025-03-18T00:00:00Z'), coords: "N 42\u00b0 26.924' W 76\u00b0 26.812'", labelBelow: true },
   { id: 'egg6489edb8c8318336', name: 'NINJA', location: 'Gamefarm', lifeFrom: Date.parse('2026-03-21T00:00:00Z'), coords: "N 42\u00b0 26.926' W 76\u00b0 26.757'" },
 ];
 
@@ -228,6 +226,8 @@ export const ARCHIVE: Record<string, SensorPoint[]> = Object.fromEntries(
 );
 
 export const RETIRED = [
+  // labelBelow: sits under GLITZ/CAMPS, so its name drops beneath the dot
+  { coords: "N 42\u00b0 26.924' W 76\u00b0 26.812'", name: 'CENSE', from: '3/18/25', to: '12/20/26', labelBelow: true },
   { coords: "N 42\u00b0 27.060' W 76\u00b0 26.863'", name: 'GRASP', from: '5/14/25', to: '8/29/26' },
   { coords: "N 42\u00b0 27.032' W 76\u00b0 26.729'", name: 'CAMPS', from: '4/18/25', to: '4/19/26' },
   { coords: "N 42\u00b0 26.949' W 76\u00b0 26.816'", name: 'GLITZ', from: '3/18/25', to: '4/13/26' },

@@ -236,7 +236,7 @@ export const POSTS: Post[] = [
     photo: '/projects/nisar.webp',
     body: [
       "Five Zynect Soilmote nodes at the Game Farm log volumetric water content about every half hour over LoRa. NISAR estimates the same quantity from orbit with radar; the nodes are the ground reference it gets checked against.",
-      'CENSE and NINJA are reporting. GRASP, CAMPS, and GLITZ have stopped, and their full archives are on the data page.',
+      'NINJA is reporting. CENSE, GRASP, CAMPS, and GLITZ have stopped, and their full archives are on the data page.',
     ],
     links: [
       { label: 'Soil moisture charts', href: '#/sensors/soil' },
