@@ -21,6 +21,12 @@ A new Outline shows a "Create workspace" form to anyone who opens the address, a
 Claim it the moment it goes online, then turn on "Require invites" before sharing the address. Until both are done, keep
 the service offline.
 
+## Google login
+
+The client is "GeoData Wiki" in the Google Cloud project `geodata-hub`, beside JupyterHub's client. The project is
+limited to cornell.edu accounts. Its app name, "geodata lab", is shared by every client in it, so changing that name
+changes JupyterHub's sign-in screen too. The client secret lives only in Railway, as `GOOGLE_CLIENT_SECRET`.
+
 ## Sync
 
 ```bash
@@ -44,6 +50,7 @@ The API key needs only these scopes:
 | --- | --- | --- | --- |
 | Outline | Orion | Editor, search, history and Google login already exist | Cloudflare Access: free tier stops at 50 people. A wiki built into the site: the editor and search would be ours to maintain |
 | Google login, approved emails only | Orion | Members already have Cornell Google accounts | |
+| Google client in `geodata-hub` | Claude | Already limited to Cornell accounts | The "Plato" project: its app name would be shared with the wiki |
 | Separate Railway project | Claude | A wiki fault cannot take down the public site | Running it inside the site's server |
 | Roster is the approved list | Claude | One list to keep, already reviewed | A second list of emails |
 | Suspend, never delete | Claude | Pages keep their author, and it can be undone | Deleting accounts |
