@@ -15,6 +15,12 @@ This repository is public. Wiki pages, keys and private email addresses never go
 
 A merge to `main` that adds a person to `members.json` gives that person the wiki. Review those changes with that in mind.
 
+## First start
+
+A new Outline shows a "Create workspace" form to anyone who opens the address, and whoever fills it in is the admin.
+Claim it the moment it goes online, then turn on "Require invites" before sharing the address. Until both are done, keep
+the service offline.
+
 ## Sync
 
 ```bash
