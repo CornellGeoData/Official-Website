@@ -521,13 +521,22 @@
     "subteam": "Water",
     "photo": "/members/henry-hirsch.webp",
     "email": "hih7@cornell.edu",
-    "major": "Earth and Climate Sciences"
+    "major": "Earth and Climate Sciences",
+    "graduationYear": 2030
   },
   {
     "name": "Nathan Han",
     "subteam": "Air",
     "photo": "/members/nathan.webp",
     "email": "nbh38@cornell.edu",
+    "major": "Atmospheric Science",
+    "graduationYear": 2030
+  },
+  {
+    "name": "Ema West",
+    "subteam": "Air",
+    "photo": "/members/ema.webp",
+    "email": "elw242@cornell.edu",
     "major": "Atmospheric Science"
   }
 ]
