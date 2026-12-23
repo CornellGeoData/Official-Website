@@ -1,6 +1,6 @@
 // Shared projects for the Visualizations list.
 export interface Visualization {
-  id: 'map' | 'charts' | 'forecast' | 'verify' | 'lidar' | 'hexapod';
+  id: 'map' | 'charts' | 'forecast' | 'verify' | 'energy' | 'lidar' | 'hexapod';
   label: string;
   blurb: string;
   thumb: string;
@@ -14,6 +14,7 @@ export interface Visualization {
 // superstorm-model: NASA Goddard, commons.wikimedia.org/wiki/File:Tracking_a_Superstorm_(hd_video)_(8970128995).jpg
 // lidar-relief: NOAA Ocean Exploration, commons.wikimedia.org/wiki/File:Airborne_Lidar_Bathymetric_Technology.jpg
 // weather-sensor: NOAA NSSL, commons.wikimedia.org/wiki/File:2020_CLAMPS_Norman_OK-7.jpg
+// building-energy: a frame of the Building Energy stage itself (Esri imagery, OpenStreetMap footprints)
 export const VISUALIZATIONS: Visualization[] = [
   {
     id: 'hexapod',
@@ -21,6 +22,13 @@ export const VISUALIZATIONS: Visualization[] = [
     blurb: 'Explore the Hexapod MKII in 3D. Select a leg, adjust its joints, and inspect each part.',
     thumb: '/visualizations/hexapod-walk.webp',
     hash: '#/sensors/hexapod',
+  },
+  {
+    id: 'energy',
+    label: 'Building Energy',
+    blurb: 'How well can we forecast campus electricity use? Compare each building\'s daily load with forecasts made a week ahead, through a year that includes January\'s cold snaps.',
+    thumb: '/visualizations/building-energy.webp',
+    hash: '#/sensors/energy',
   },
   {
     id: 'map',
