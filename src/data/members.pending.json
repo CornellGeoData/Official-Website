@@ -10,7 +10,7 @@
   {
     "name": "Nathan Han",
     "subteam": "Air",
-    "photo": "",
+    "photo": "/members/nathan.webp",
     "email": "nbh38@cornell.edu",
     "major": "Atmospheric Science"
   },
@@ -24,7 +24,7 @@
   {
     "name": "Woodford Pollach",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/woodford.webp",
     "email": "wmp49@cornell.edu",
     "major": "Environmental Engineering",
     "badge": "Tech"
@@ -39,21 +39,21 @@
   {
     "name": "Henry Hirsch",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/henry-hirsch.webp",
     "email": "hih7@cornell.edu",
     "major": "Earth and Climate Sciences"
   },
   {
     "name": "Kim Gerald Doca Garcia",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/kim.webp",
     "email": "kdg57@cornell.edu",
     "major": "Environment and Sustainability and Landscape Architecture"
   },
   {
     "name": "Anna Malikov",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/anna.webp",
     "email": "am3597@cornell.edu",
     "major": "Biological Sciences"
   },
@@ -68,7 +68,7 @@
   {
     "name": "Erika Chiu",
     "subteam": "Data",
-    "photo": "",
+    "photo": "/members/erika.webp",
     "email": "ec2232@cornell.edu",
     "major": "Computer Science & Statistical Science",
     "linkedin": "https://www.linkedin.com/in/erikachiu/"
@@ -101,7 +101,7 @@
   {
     "name": "Woodford Pollach",
     "subteam": "Tech",
-    "photo": "",
+    "photo": "/members/woodford.webp",
     "email": "wmp49@cornell.edu",
     "major": "Environmental Engineering",
     "badge": "Water"
@@ -109,7 +109,7 @@
   {
     "name": "Qianheng (Hendry) Xu",
     "subteam": "Tech",
-    "photo": "",
+    "photo": "/members/hendry.webp",
     "email": "qx235@cornell.edu",
     "major": "Computer Science & Mathematics",
     "website": "https://internetguy.dev/",

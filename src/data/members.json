@@ -386,7 +386,7 @@
   {
     "name": "Hendry Xu",
     "subteam": "Tech",
-    "photo": "",
+    "photo": "/members/hendry.webp",
     "email": "qx235@cornell.edu",
     "major": "Computer Science and Mathematics",
     "linkedin": "https://www.linkedin.com/in/hendryxu/",
@@ -408,7 +408,7 @@
   {
     "name": "Erika Chiu",
     "subteam": "Data",
-    "photo": "",
+    "photo": "/members/erika.webp",
     "email": "ec2232@cornell.edu",
     "major": "Computer Science and Statistics",
     "linkedin": "https://www.linkedin.com/in/erikachiu/",
@@ -474,7 +474,7 @@
   {
     "name": "Woodford Pollach",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/woodford.webp",
     "email": "wmp49@cornell.edu",
     "major": "Environmental Engineering",
     "graduationYear": 2030
@@ -501,7 +501,7 @@
   {
     "name": "Anna Malikov",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/anna.webp",
     "email": "am3597@cornell.edu",
     "major": "Biological Sciences",
     "linkedin": "https://www.linkedin.com/in/anna-malikov-510475392/",
@@ -510,10 +510,24 @@
   {
     "name": "Kim Garcia",
     "subteam": "Water",
-    "photo": "",
+    "photo": "/members/kim.webp",
     "email": "kdg57@cornell.edu",
     "major": "Environment and Sustainability & Landscape Architecture",
     "graduationYear": 2030,
     "funFact": "I once spent the same day for 48 hours by flying to another island for 30 mins that had a 24hr timezone difference (basically flew for 30 mins to the other side of the international date line)."
+  },
+  {
+    "name": "Henry Hirsch",
+    "subteam": "Water",
+    "photo": "/members/henry-hirsch.webp",
+    "email": "hih7@cornell.edu",
+    "major": "Earth and Climate Sciences"
+  },
+  {
+    "name": "Nathan Han",
+    "subteam": "Air",
+    "photo": "/members/nathan.webp",
+    "email": "nbh38@cornell.edu",
+    "major": "Atmospheric Science"
   }
 ]
