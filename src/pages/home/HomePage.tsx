@@ -191,9 +191,9 @@ export function HomePage() {
         <figure className="map-frame" style={{ margin: '0 auto', position: 'relative', maxWidth: 840 }}>
           <picture>
             {import.meta.env.PROD && <source media="(max-width: 720px)" srcSet="/team-800.webp" />}
-            <img loading="lazy" decoding="async" src="/team.webp" alt="The GeoData team on the stairs of Upson Hall" style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1600/1066' }} />
+            <img loading="lazy" decoding="async" src="/team.webp" alt="The GeoData team in fall 2026" style={{ display: 'block', width: '100%', height: 'auto', aspectRatio: '1600/1066' }} />
           </picture>
-          <figcaption className="team-photo-caption" style={{ position: 'absolute', bottom: 30, left: 30, background: '#086727', color: '#eaf2ee', fontFamily: "'Intan',sans-serif", fontSize: 'clamp(16px,2.2vw,24px)', letterSpacing: '0.04em', padding: '10px 22px', whiteSpace: 'nowrap' }}>Team Photo '25 – '26</figcaption>
+          <figcaption className="team-photo-caption" style={{ position: 'absolute', bottom: 30, left: 30, background: '#086727', color: '#eaf2ee', fontFamily: "'Intan',sans-serif", fontSize: 'clamp(16px,2.2vw,24px)', letterSpacing: '0.04em', padding: '10px 22px', whiteSpace: 'nowrap' }}>Team Photo '26 – '27</figcaption>
         </figure>
       </div>
     </section>
